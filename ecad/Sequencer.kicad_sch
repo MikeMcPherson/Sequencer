@@ -12,6 +12,316 @@
 		(comment 1 "University of Virginia")
 	)
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Molex-KK254-3pin-22053031:22053031"
 			(pin_names
 				(offset 1.016)
@@ -1752,21 +2062,51 @@
 			(embedded_fonts no)
 		)
 	)
+	(text_box "PULL TO GND"
+		(exclude_from_sim no)
+		(at 99.06 58.42 0)
+		(size 185.42 127)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "056fa16e-23d2-4073-8fd7-9cf79568a479")
+	)
 	(junction
-		(at 309.88 46.99)
+		(at 149.86 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ee242ef-cafc-4a31-94ca-8cc0fea47d85")
 	)
 	(junction
-		(at 309.88 41.91)
+		(at 149.86 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b66aa6e4-6ba3-4786-b9a1-8c688583a3d6")
 	)
 	(wire
 		(pts
-			(xy 228.6 44.45) (xy 231.14 44.45)
+			(xy 66.04 71.12) (xy 68.58 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05fe1b99-72bc-4ff3-8415-5ab9eb615d82")
+	)
+	(wire
+		(pts
+			(xy 68.58 27.94) (xy 71.12 27.94)
 		)
 		(stroke
 			(width 0)
@@ -1776,7 +2116,7 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 34.29) (xy 330.2 34.29)
+			(xy 167.64 17.78) (xy 170.18 17.78)
 		)
 		(stroke
 			(width 0)
@@ -1786,7 +2126,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 40.64) (xy 271.78 40.64)
+			(xy 109.22 24.13) (xy 111.76 24.13)
 		)
 		(stroke
 			(width 0)
@@ -1796,7 +2136,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 38.1) (xy 271.78 38.1)
+			(xy 109.22 21.59) (xy 111.76 21.59)
 		)
 		(stroke
 			(width 0)
@@ -1806,7 +2146,17 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 39.37) (xy 330.2 39.37)
+			(xy 74.93 194.31) (xy 77.47 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33935b51-7a64-4573-8c15-4223eb736a1c")
+	)
+	(wire
+		(pts
+			(xy 167.64 22.86) (xy 170.18 22.86)
 		)
 		(stroke
 			(width 0)
@@ -1816,7 +2166,17 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 43.18) (xy 271.78 43.18)
+			(xy 53.34 73.66) (xy 53.34 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fb17d1c-c629-4b81-962f-3955359b2500")
+	)
+	(wire
+		(pts
+			(xy 109.22 26.67) (xy 111.76 26.67)
 		)
 		(stroke
 			(width 0)
@@ -1826,7 +2186,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 41.91) (xy 330.2 41.91)
+			(xy 149.86 25.4) (xy 170.18 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1836,7 +2196,17 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 36.83) (xy 309.88 36.83)
+			(xy 53.34 71.12) (xy 58.42 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c5e8d6a-7d1b-4fc2-b9a4-50ec711afe47")
+	)
+	(wire
+		(pts
+			(xy 170.18 20.32) (xy 149.86 20.32)
 		)
 		(stroke
 			(width 0)
@@ -1846,7 +2216,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 46.99) (xy 330.2 46.99)
+			(xy 149.86 30.48) (xy 170.18 30.48)
 		)
 		(stroke
 			(width 0)
@@ -1856,7 +2226,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 44.45) (xy 191.77 44.45)
+			(xy 29.21 27.94) (xy 31.75 27.94)
 		)
 		(stroke
 			(width 0)
@@ -1866,7 +2236,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 41.91) (xy 309.88 46.99)
+			(xy 149.86 25.4) (xy 149.86 30.48)
 		)
 		(stroke
 			(width 0)
@@ -1876,7 +2246,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 39.37) (xy 231.14 39.37)
+			(xy 68.58 22.86) (xy 71.12 22.86)
 		)
 		(stroke
 			(width 0)
@@ -1886,7 +2256,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 36.83) (xy 309.88 41.91)
+			(xy 149.86 20.32) (xy 149.86 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1896,7 +2266,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 39.37) (xy 191.77 39.37)
+			(xy 29.21 22.86) (xy 31.75 22.86)
 		)
 		(stroke
 			(width 0)
@@ -1906,7 +2276,7 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 44.45) (xy 330.2 44.45)
+			(xy 167.64 27.94) (xy 170.18 27.94)
 		)
 		(stroke
 			(width 0)
@@ -1916,7 +2286,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 41.91) (xy 231.14 41.91)
+			(xy 68.58 25.4) (xy 71.12 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1926,7 +2296,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 41.91) (xy 191.77 41.91)
+			(xy 29.21 25.4) (xy 31.75 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1934,8 +2304,18 @@
 		)
 		(uuid "ec02d6c8-47c1-41bb-8174-9dc0b44855d8")
 	)
+	(label "VIN12V"
+		(at 74.93 194.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "10a7b551-4c41-4562-9ea7-fb41d8479122")
+	)
 	(label "ULNA_12V"
-		(at 228.6 39.37 180)
+		(at 68.58 22.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1945,7 +2325,7 @@
 		(uuid "1d6d8191-7b76-4c09-8bb9-bf64de6171cb")
 	)
 	(label "WEATHER"
-		(at 327.66 39.37 180)
+		(at 167.64 22.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1955,7 +2335,7 @@
 		(uuid "2b666ea2-cf69-4950-be2e-32761faa7e35")
 	)
 	(label "ULNA_TX"
-		(at 228.6 41.91 180)
+		(at 68.58 25.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1965,7 +2345,7 @@
 		(uuid "7e65f3c7-e6e3-47ce-8372-94c83656753e")
 	)
 	(label "VLNA_TX"
-		(at 189.23 41.91 180)
+		(at 29.21 25.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1975,7 +2355,7 @@
 		(uuid "bba08ffa-9c33-4f6b-ab02-e8d8b9b30982")
 	)
 	(label "ROOF_LIGHTS"
-		(at 327.66 44.45 180)
+		(at 167.64 27.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1985,7 +2365,7 @@
 		(uuid "c80cfb15-ab60-4c2b-b9f3-b1ca01dffe01")
 	)
 	(label "VLNA_12V"
-		(at 189.23 39.37 180)
+		(at 29.21 22.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1994,8 +2374,18 @@
 		)
 		(uuid "c8b2fde1-7251-4bb1-b016-8f1bf0451b83")
 	)
+	(label "VIN12V"
+		(at 68.58 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbabb21c-f4bf-438e-ba55-56043af9c755")
+	)
 	(label "SLNA_12V"
-		(at 269.24 38.1 180)
+		(at 109.22 21.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2005,7 +2395,7 @@
 		(uuid "d1ab097e-50ce-4e38-8b57-87e24ad6970b")
 	)
 	(label "SLNA_TX"
-		(at 269.24 40.64 180)
+		(at 109.22 24.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2015,7 +2405,7 @@
 		(uuid "ef6d66b5-f78b-4d0a-9112-0f6268e75e25")
 	)
 	(label "ROOF_AUX_12V"
-		(at 327.66 34.29 180)
+		(at 167.64 17.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2026,7 +2416,7 @@
 	)
 	(symbol
 		(lib_id "ULN2003D1013TR:ULN2003D1013TR")
-		(at 71.12 76.2 0)
+		(at 101.6 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2037,7 +2427,7 @@
 		(fields_autoplaced yes)
 		(uuid "2219c782-9006-45e8-9870-a98634108e90")
 		(property "Reference" "CR1"
-			(at 91.44 66.04 0)
+			(at 121.92 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2047,7 +2437,7 @@
 			)
 		)
 		(property "Value" "ULN2003D1013TR"
-			(at 91.44 68.58 0)
+			(at 121.92 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2057,7 +2447,7 @@
 			)
 		)
 		(property "Footprint" "SO-16_STM"
-			(at 71.12 76.2 0)
+			(at 101.6 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2069,7 +2459,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/uln2001.pdf"
-			(at 71.12 76.2 0)
+			(at 101.6 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2081,7 +2471,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 71.12 76.2 0)
+			(at 101.6 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2092,7 +2482,7 @@
 			)
 		)
 		(property "DigiKey Part Number" "497-2345-1-ND"
-			(at 71.12 76.2 0)
+			(at 101.6 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2161,7 +2551,7 @@
 	)
 	(symbol
 		(lib_id "Molex-kk254-6pin-22053061:22053061")
-		(at 330.2 34.29 0)
+		(at 170.18 17.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2172,7 +2562,7 @@
 		(fields_autoplaced yes)
 		(uuid "262e18ba-463a-42d1-8c8c-556046558365")
 		(property "Reference" "J4"
-			(at 344.17 39.3699 0)
+			(at 184.15 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2183,7 +2573,7 @@
 			)
 		)
 		(property "Value" "ROOF AUX/WEATHER/LIGHTS"
-			(at 344.17 41.9099 0)
+			(at 184.15 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2194,7 +2584,7 @@
 			)
 		)
 		(property "Footprint" "CONN_A-7478-06A_MOL"
-			(at 330.2 34.29 0)
+			(at 170.18 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2206,7 +2596,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/22053061?display=pdf"
-			(at 330.2 34.29 0)
+			(at 170.18 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2218,7 +2608,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 330.2 34.29 0)
+			(at 170.18 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2229,7 +2619,7 @@
 			)
 		)
 		(property "DigiKey Part Number" "WM4304-ND"
-			(at 330.2 34.29 0)
+			(at 170.18 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2268,7 +2658,7 @@
 	)
 	(symbol
 		(lib_id "Molex-KK254-3pin-22053031:22053031")
-		(at 191.77 39.37 0)
+		(at 31.75 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2279,7 +2669,7 @@
 		(fields_autoplaced yes)
 		(uuid "389d73b1-da0e-4ad1-8f19-55601fb87b0f")
 		(property "Reference" "J1"
-			(at 205.74 40.6399 0)
+			(at 45.72 24.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2290,7 +2680,7 @@
 			)
 		)
 		(property "Value" "VHF LNA"
-			(at 205.74 43.1799 0)
+			(at 45.72 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2301,7 +2691,7 @@
 			)
 		)
 		(property "Footprint" "22053031:CONN_A-7478-03A_MOL"
-			(at 191.77 39.37 0)
+			(at 31.75 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2313,7 +2703,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/22053031_Molex.pdf"
-			(at 191.77 39.37 0)
+			(at 31.75 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2325,7 +2715,7 @@
 			)
 		)
 		(property "Description" "KK 254 Solid Header, Right-Angle, with Friction Lock, 3 Circuits, Matte Tin (Sn) Plating, Bag"
-			(at 191.77 39.37 0)
+			(at 31.75 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2337,7 +2727,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/22053031_Molex.pdf"
-			(at 191.77 39.37 0)
+			(at 31.75 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2349,7 +2739,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Molex"
-			(at 191.77 39.37 0)
+			(at 31.75 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2361,7 +2751,7 @@
 			)
 		)
 		(property "MFR_NAME" "Molex Connector Corporation"
-			(at 191.77 39.37 0)
+			(at 31.75 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2373,7 +2763,7 @@
 			)
 		)
 		(property "MPN" "22053031"
-			(at 191.77 39.37 0)
+			(at 31.75 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2385,7 +2775,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/22053031/Molex/view-part/"
-			(at 191.77 39.37 0)
+			(at 31.75 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2397,7 +2787,7 @@
 			)
 		)
 		(property "DigiKey Part Number" "WM4301-ND"
-			(at 191.77 39.37 0)
+			(at 31.75 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2427,7 +2817,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 309.88 46.99 0)
+		(at 149.86 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2438,7 +2828,7 @@
 		(fields_autoplaced yes)
 		(uuid "4aef7f58-4093-4118-a156-34820eabadcc")
 		(property "Reference" "#PWR06"
-			(at 309.88 53.34 0)
+			(at 149.86 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2449,7 +2839,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 309.88 52.07 0)
+			(at 149.86 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2459,7 +2849,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 309.88 46.99 0)
+			(at 149.86 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2470,7 +2860,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 46.99 0)
+			(at 149.86 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2481,7 +2871,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 309.88 46.99 0)
+			(at 149.86 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2504,8 +2894,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 189.23 44.45 0)
+		(lib_id "Device:Fuse")
+		(at 62.23 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2514,10 +2904,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8e6f204c-9cd9-418f-a902-0b2bcb63459f")
-		(property "Reference" "#PWR03"
-			(at 189.23 50.8 0)
-			(hide yes)
+		(uuid "70758312-cef3-440d-94d8-1b0b6eeab3bc")
+		(property "Reference" "F1"
+			(at 62.23 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2526,8 +2915,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 189.23 49.53 0)
+		(property "Value" "Fuse 20A"
+			(at 62.23 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2537,7 +2926,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 44.45 0)
+			(at 62.23 72.898 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2548,7 +2937,169 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 44.45 0)
+			(at 62.23 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 62.23 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "da1f9948-7f49-4c4b-a168-3f1a58e662e0")
+		)
+		(pin "1"
+			(uuid "c4604f25-6558-4443-a8e6-49a6812bbe84")
+		)
+		(instances
+			(project "Sequencer"
+				(path "/612fc2ed-1f1a-4b84-8fa7-06445e711c0d"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 48.26 71.12 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8265cf39-051e-4065-bc41-f0e29e69b099")
+		(property "Reference" "J5"
+			(at 48.26 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VIN 12V NOMINAL"
+			(at 48.26 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 48.26 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df12b67d-c592-4ec2-88a1-e77d458d85b9")
+		)
+		(pin "2"
+			(uuid "e8847690-1f9f-492b-a364-4544e96c5915")
+		)
+		(instances
+			(project "Sequencer"
+				(path "/612fc2ed-1f1a-4b84-8fa7-06445e711c0d"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 29.21 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8e6f204c-9cd9-418f-a902-0b2bcb63459f")
+		(property "Reference" "#PWR03"
+			(at 29.21 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2559,7 +3110,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 189.23 44.45 0)
+			(at 29.21 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2582,8 +3133,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 53.34 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ca6f369-aeb9-44c8-a9fb-5edfa956abc9")
+		(property "Reference" "#PWR07"
+			(at 53.34 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.34 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2210352b-38a7-42af-aac4-fa13bc8c444b")
+		)
+		(instances
+			(project "Sequencer"
+				(path "/612fc2ed-1f1a-4b84-8fa7-06445e711c0d"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Molex-KK254-3pin-22053031:22053031")
-		(at 271.78 38.1 0)
+		(at 111.76 21.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2594,7 +3223,7 @@
 		(fields_autoplaced yes)
 		(uuid "aca201dc-3b52-457f-9828-f323f45286fa")
 		(property "Reference" "J3"
-			(at 285.75 39.3699 0)
+			(at 125.73 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2605,7 +3234,7 @@
 			)
 		)
 		(property "Value" "S-BAND LNA"
-			(at 285.75 41.9099 0)
+			(at 125.73 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2616,7 +3245,7 @@
 			)
 		)
 		(property "Footprint" "22053031:CONN_A-7478-03A_MOL"
-			(at 271.78 38.1 0)
+			(at 111.76 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2628,7 +3257,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/22053031_Molex.pdf"
-			(at 271.78 38.1 0)
+			(at 111.76 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2640,7 +3269,7 @@
 			)
 		)
 		(property "Description" "KK 254 Solid Header, Right-Angle, with Friction Lock, 3 Circuits, Matte Tin (Sn) Plating, Bag"
-			(at 271.78 38.1 0)
+			(at 111.76 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2652,7 +3281,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/22053031_Molex.pdf"
-			(at 271.78 38.1 0)
+			(at 111.76 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2664,7 +3293,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Molex"
-			(at 271.78 38.1 0)
+			(at 111.76 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2676,7 +3305,7 @@
 			)
 		)
 		(property "MFR_NAME" "Molex Connector Corporation"
-			(at 271.78 38.1 0)
+			(at 111.76 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2688,7 +3317,7 @@
 			)
 		)
 		(property "MPN" "22053031"
-			(at 271.78 38.1 0)
+			(at 111.76 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2700,7 +3329,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/22053031/Molex/view-part/"
-			(at 271.78 38.1 0)
+			(at 111.76 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2712,7 +3341,7 @@
 			)
 		)
 		(property "DigiKey Part Number" "WM4301-ND"
-			(at 271.78 38.1 0)
+			(at 111.76 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2742,7 +3371,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 269.24 43.18 0)
+		(at 109.22 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2753,7 +3382,7 @@
 		(fields_autoplaced yes)
 		(uuid "e3291e9f-8a2f-41c6-ac36-37b6a49ff649")
 		(property "Reference" "#PWR05"
-			(at 269.24 49.53 0)
+			(at 109.22 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2764,7 +3393,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 269.24 48.26 0)
+			(at 109.22 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2774,7 +3403,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 269.24 43.18 0)
+			(at 109.22 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2785,7 +3414,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 269.24 43.18 0)
+			(at 109.22 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2796,7 +3425,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 269.24 43.18 0)
+			(at 109.22 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2820,7 +3449,7 @@
 	)
 	(symbol
 		(lib_id "Molex-KK254-3pin-22053031:22053031")
-		(at 231.14 39.37 0)
+		(at 71.12 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2831,7 +3460,7 @@
 		(fields_autoplaced yes)
 		(uuid "f06bdddd-942a-449b-94a3-4a43c2416e9e")
 		(property "Reference" "J2"
-			(at 245.11 40.6399 0)
+			(at 85.09 24.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2842,7 +3471,7 @@
 			)
 		)
 		(property "Value" "UHF LNA"
-			(at 245.11 43.1799 0)
+			(at 85.09 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2853,7 +3482,7 @@
 			)
 		)
 		(property "Footprint" "22053031:CONN_A-7478-03A_MOL"
-			(at 231.14 39.37 0)
+			(at 71.12 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2865,7 +3494,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/22053031_Molex.pdf"
-			(at 231.14 39.37 0)
+			(at 71.12 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2877,7 +3506,7 @@
 			)
 		)
 		(property "Description" "KK 254 Solid Header, Right-Angle, with Friction Lock, 3 Circuits, Matte Tin (Sn) Plating, Bag"
-			(at 231.14 39.37 0)
+			(at 71.12 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2889,7 +3518,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/22053031_Molex.pdf"
-			(at 231.14 39.37 0)
+			(at 71.12 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2901,7 +3530,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Molex"
-			(at 231.14 39.37 0)
+			(at 71.12 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2913,7 +3542,7 @@
 			)
 		)
 		(property "MFR_NAME" "Molex Connector Corporation"
-			(at 231.14 39.37 0)
+			(at 71.12 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2925,7 +3554,7 @@
 			)
 		)
 		(property "MPN" "22053031"
-			(at 231.14 39.37 0)
+			(at 71.12 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2937,7 +3566,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/22053031/Molex/view-part/"
-			(at 231.14 39.37 0)
+			(at 71.12 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2949,7 +3578,7 @@
 			)
 		)
 		(property "DigiKey Part Number" "WM4301-ND"
-			(at 231.14 39.37 0)
+			(at 71.12 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2960,13 +3589,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "95c4b060-ab06-46e6-8c2f-34dfbe71b903")
+			(uuid "95c4b060-ab06-46e6-8c2f-34dfbe71b904")
 		)
 		(pin "3"
-			(uuid "ff84bec1-bbf1-40ef-83e3-5e43625c2e6d")
+			(uuid "ff84bec1-bbf1-40ef-83e3-5e43625c2e6e")
 		)
 		(pin "1"
-			(uuid "4de3d7e0-ab0c-40f6-a759-ae02afa4be38")
+			(uuid "4de3d7e0-ab0c-40f6-a759-ae02afa4be39")
 		)
 		(instances
 			(project "Sequencer"
@@ -2979,7 +3608,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 228.6 44.45 0)
+		(at 68.58 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2990,7 +3619,7 @@
 		(fields_autoplaced yes)
 		(uuid "f9efd9e0-2fb9-428b-8291-04b7ac6a86c2")
 		(property "Reference" "#PWR04"
-			(at 228.6 50.8 0)
+			(at 68.58 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3001,7 +3630,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 228.6 49.53 0)
+			(at 68.58 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3011,7 +3640,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 228.6 44.45 0)
+			(at 68.58 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3022,7 +3651,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 44.45 0)
+			(at 68.58 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3033,7 +3662,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 228.6 44.45 0)
+			(at 68.58 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3056,8 +3685,8 @@
 		)
 	)
 	(sheet
-		(at 132.08 74.93)
-		(size 40.64 31.75)
+		(at 231.14 146.05)
+		(size 21.59 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -3072,7 +3701,7 @@
 		)
 		(uuid "aa8c9ea9-a25c-40e0-8136-9adbe1e7133a")
 		(property "Sheetname" "INA260"
-			(at 132.08 74.2184 0)
+			(at 231.14 145.3384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3083,7 +3712,7 @@
 			)
 		)
 		(property "Sheetfile" "INA260.kicad_sch"
-			(at 132.08 107.2646 0)
+			(at 231.14 164.4146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3094,7 +3723,7 @@
 			)
 		)
 		(pin "A0" input
-			(at 132.08 77.47 180)
+			(at 231.14 148.59 180)
 			(uuid "18c908f1-1b83-4241-a6f4-be8b39e33e67")
 			(effects
 				(font
@@ -3104,7 +3733,7 @@
 			)
 		)
 		(pin "A1" input
-			(at 132.08 80.01 180)
+			(at 231.14 151.13 180)
 			(uuid "ab97dd14-d085-4e7d-b654-b11c376e9772")
 			(effects
 				(font
@@ -3114,7 +3743,7 @@
 			)
 		)
 		(pin "SCL" input
-			(at 132.08 82.55 180)
+			(at 231.14 153.67 180)
 			(uuid "3fbabde0-d19b-48a4-9be3-73da4f29aec3")
 			(effects
 				(font
@@ -3124,7 +3753,7 @@
 			)
 		)
 		(pin "SDA" bidirectional
-			(at 132.08 85.09 180)
+			(at 231.14 156.21 180)
 			(uuid "ef169d06-bd08-4fa8-8e74-11cdc85e9f51")
 			(effects
 				(font
@@ -3134,7 +3763,7 @@
 			)
 		)
 		(pin "SOURCE" input
-			(at 132.08 87.63 180)
+			(at 231.14 158.75 180)
 			(uuid "6536c564-e066-440a-bdc0-4c66c1b1d030")
 			(effects
 				(font
@@ -3144,7 +3773,7 @@
 			)
 		)
 		(pin "VS" input
-			(at 132.08 90.17 180)
+			(at 231.14 161.29 180)
 			(uuid "9b52bfac-48fc-47da-b95c-bc70941da44e")
 			(effects
 				(font
@@ -3154,7 +3783,7 @@
 			)
 		)
 		(pin "LOAD" output
-			(at 172.72 77.47 0)
+			(at 252.73 148.59 0)
 			(uuid "659562a1-342d-4709-8790-5283e0b4f98f")
 			(effects
 				(font
@@ -3172,7 +3801,7 @@
 		)
 	)
 	(sheet
-		(at 191.77 96.52)
+		(at 77.47 191.77)
 		(size 35.56 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3188,7 +3817,7 @@
 		)
 		(uuid "f2456d62-3ca7-4e97-b933-903c9b98b477")
 		(property "Sheetname" "Boost28V"
-			(at 191.77 95.8084 0)
+			(at 77.47 191.0584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3199,7 +3828,7 @@
 			)
 		)
 		(property "Sheetfile" "Boost28V.kicad_sch"
-			(at 191.77 125.0446 0)
+			(at 77.47 220.2946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3207,6 +3836,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "VIN12V" input
+			(at 77.47 194.31 180)
+			(uuid "f1ca36e3-f055-42d2-81a1-f221d2fabdfc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VOUT28V" output
+			(at 113.03 194.31 0)
+			(uuid "ecf51af9-2c10-43d9-95c2-cef1b85d67de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

@@ -5,4 +5,7 @@
 	(lib (name "LM5156HQPWPRQ1") (type "KiCad") (uri "${KICAD_USER_CADFILES}/LM5156HQPWPRQ1/2026-12-08_15-58-48.kicad_sym") (options "") (descr ""))
 	(lib (name "Molex-KK254-3pin-22053031") (type "KiCad") (uri "${KICAD_USER_CADFILES}/Molex-KK254-3pin-22053031/22053031.kicad_sym") (options "") (descr ""))
 	(lib (name "Molex-kk254-6pin-22053061") (type "KiCad") (uri "${KICAD_USER_CADFILES}/Molex-kk254-6pin-22053061/2026-12-09_06-00-51.kicad_sym") (options "") (descr ""))
+	(lib (name "STPS20M100SG-TR") (type "KiCad") (uri "${KICAD_USER_CADFILES}/STPS20M100SG_TR/STPS20M100SG-TR.kicad_sym") (options "") (descr ""))
+	(lib (name "SRR1208-120ML") (type "KiCad") (uri "${KICAD_USER_CADFILES}/SRR1208_120ML/SRR1208-120ML.kicad_sym") (options "") (descr ""))
+	(lib (name "CSD18563Q5A") (type "KiCad") (uri "${KICAD_USER_CADFILES}/CSD18563Q5A/2026-12-10_02-38-25.kicad_sym") (options "") (descr ""))
 )
